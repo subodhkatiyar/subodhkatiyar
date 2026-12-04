@@ -1,7 +1,7 @@
 # Hi, I'm Subodh 👋
 **Senior Front-End Engineer building design systems, real-time data UIs and framework-agnostic Web Components with Vue, Nuxt, React and TypeScript.**
 
-📍 [City, India] · 🔗 [Portfolio](https://subodh-katiyar-portfolio.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/subodh-katiyar-892700143) · 📫 inboxofsubodh@gmail.com
+📍 [Indore, Madhya Pradesh, India] · 🔗 [Portfolio](https://subodh-katiyar-portfolio.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/subodh-katiyar-892700143) · 📫 inboxofsubodh@gmail.com
 
 7+ years across enterprise SaaS and SSR content sites. Most recently tech lead for the front-end of a regulatory compliance platform spanning 4 platforms on mixed Vue and React codebases.
 
