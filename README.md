@@ -81,13 +81,6 @@ Results from my work on Galaxy and client projects at Tudip (employer code is pr
 
 </details>
 
-## 📊 GitHub activity
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=subodhkatiyar&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subodhkatiyar&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
 ---
 
 <p align="center">
