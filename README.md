@@ -23,7 +23,6 @@
 - 🧩 I make **one component work in every framework**: Web Components / Custom Elements shared across Vue and React
 - ⚡ I care about **performance**: virtualized rendering, code splitting, bundle size, Lighthouse
 - ♿ I build **accessible UI** (WCAG 2.1 AA) and test it (Jest, Vitest, Cypress)
-- 🌱 Currently building public demos of this work in the three repos below
 
 ## 🛠️ Tech stack
 
@@ -41,16 +40,6 @@
 | **Architecture** | Web Components, design systems, component libraries, SSR/SPA, virtualized rendering |
 | **Data & CMS** | REST, GraphQL, Prismic, Contentful |
 | **Quality** | Jest, Vitest, Cypress, ESLint, Lighthouse, WCAG 2.1 AA, CI/CD |
-
-## 🚀 Featured projects
-
-> 🚧 Public showpiece repos in progress. Each one has a live demo, screenshot, and a documented architecture trade-off.
-
-| Project | What it shows | Stack |
-|---|---|---|
-| **[wc-grid-wrapper](https://github.com/subodhkatiyar/wc-grid-wrapper)** | One AG Grid Web Component used unchanged from a Vue 3 app and a React app | Lit · AG Grid · Vue 3 · React · TypeScript |
-| **[realtime-event-dashboard](https://github.com/subodhkatiyar/realtime-event-dashboard)** | A high-volume simulated event stream kept responsive with virtualized rendering and batched updates | React · TypeScript · Vite |
-| **[nuxt3-ssr-site](https://github.com/subodhkatiyar/nuxt3-ssr-site)** | SSR content site with headless CMS data and a Lighthouse score badge | Nuxt 3 · Pinia · Tailwind · TypeScript |
 
 ## 📈 Impact at work
 
